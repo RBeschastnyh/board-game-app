@@ -13,6 +13,7 @@ import java.util.UUID;
 @AllArgsConstructor
 public class User implements Serializable {
 
+    @Builder.Default
     private UUID id = UUID.randomUUID();
     private String email;
     private String login;

@@ -12,6 +12,7 @@ import java.util.UUID;
 @AllArgsConstructor
 public class AppSession {
 
+    @Builder.Default
     private UUID id = UUID.randomUUID();
     private UUID sessionId;
     private User user;
